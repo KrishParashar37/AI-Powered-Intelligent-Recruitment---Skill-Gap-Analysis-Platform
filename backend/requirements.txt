@@ -1,0 +1,24 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+alembic
+pydantic
+pydantic-settings
+python-dotenv
+requests
+python-multipart
+# AI/ML
+spacy
+transformers
+torch
+faiss-cpu
+openai
+google-generativeai
+langchain
+langchain-openai
+langchain-community
+pypdf
+tiktoken
+numpy
+pandas
